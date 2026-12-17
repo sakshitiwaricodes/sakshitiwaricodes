@@ -37,7 +37,7 @@
 ### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=javascript,python,java,html,css" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=javascript,python,java,html,css,ruby" alt="Languages" />
 </p>
 
 ### Frontend
@@ -144,7 +144,7 @@ Frontend     → React + Vite
 
 ---
 
-## 🎯 2026 → 2027
+## 🎯 2027 → 2028
 
 ```text
         LEARN
